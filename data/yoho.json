@@ -1,1 +1,1 @@
-{"status":"ok","data":{"date":"2026-12-20","hour":6,"rows":[{"loc_id":"C棟","visitor_count":27,"avg_dwell":10,"stay_count":14},{"loc_id":"ひとなる図書館","visitor_count":3,"avg_dwell":0,"stay_count":0}],"flows":[]}}
+{"status":"ok","data":{"date":"2026-12-20","hour":9,"rows":[{"loc_id":"C棟","visitor_count":56,"avg_dwell":4,"stay_count":14},{"loc_id":"ひとなる図書館","visitor_count":16,"avg_dwell":0,"stay_count":0}],"flows":[]}}
